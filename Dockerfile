@@ -1,5 +1,5 @@
 # -------- Stage 1: Build Go binary --------
-    FROM golang:1.24 AS go-builder
+    FROM golang:1.25 AS go-builder
 
     WORKDIR /goapp
     
@@ -15,7 +15,7 @@
     
     # ---- Stage 2: Build/Prepare Node.js App ----
     # Renamed stage for clarity
-    FROM node:20 AS node-builder
+    FROM node:22 AS node-builder
     
     WORKDIR /app
     
